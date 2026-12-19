@@ -50,10 +50,11 @@ Client and company code is private, so only my own projects link to code.
 | Softvalley | Associate software engineer | 2022 |
 | University of the Punjab | BS Computer Science | 2018 to 2022 |
 
-## Certificates and awards
+## Certificates, fellowship and awards
 
 - 🏅 Claude Certified Architect, Foundations (Anthropic, 2026)
 - 📜 Anthropic courses: Building with the Claude API, Introduction to Model Context Protocol, Claude Code in Action, Introduction to Agent Skills
+- 🎓 [Dev Weekends](https://devweekends.com) Fellowship 2025 ([DSA series](https://github.com/waseemnasir/Fellowship-2025-DSA-Series))
 - 🏆 TMC Excellence Award 2026, for the move to Odoo and the ESS platform
 - ⭐ New Emerging Talent, TMC, 2025
 - 🙌 Certificate of Appreciation for mentoring, TMC
