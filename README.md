@@ -54,6 +54,7 @@ Client and company code is private, so only my own projects link to code.
 
 - 🏅 Claude Certified Architect, Foundations (Anthropic, 2026)
 - 📜 Anthropic courses: Building with the Claude API, Introduction to Model Context Protocol, Claude Code in Action, Introduction to Agent Skills
+- 📜 Artificial Intelligence & Machine Learning, PNY Trainings, Lahore (2020)
 - 🎓 [Dev Weekends](https://devweekends.com) Fellowship 2025 ([DSA series](https://github.com/waseemnasir/Fellowship-2025-DSA-Series))
 - 🏆 TMC Excellence Award 2026, for the move to Odoo and the ESS platform
 - ⭐ New Emerging Talent, TMC, 2025
