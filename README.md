@@ -1,6 +1,6 @@
 # Hi, I'm Waseem Nasir 👋
 
-Senior full-stack engineer in Lahore, Pakistan. For five years I've built web, mobile and AI software with React, Next.js, React Native, Node.js, Python and Java, from the interface down to the database. These days much of my work is AI in production: RAG, AI agents, tool calling and MCP servers. Claude Certified Architect since May 2026.
+Senior full-stack engineer in Lahore, Pakistan. For five years I've built web, mobile and AI software with React, Next.js, React Native, Node.js, Python and Java, from the interface down to the database. These days I work more and more with AI: RAG, AI agents, tool calling and MCP. Claude Certified Architect since May 2026.
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-waseemnasir.github.io-1f2a44?style=flat-square&logo=googlechrome&logoColor=white)](https://waseemnasir.github.io)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-waseemnasir-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/waseemnasir)
@@ -8,9 +8,9 @@ Senior full-stack engineer in Lahore, Pakistan. For five years I've built web, m
 
 ## What I'm working on
 
-- 💼 **Senior software engineer at TMC.** I build and own ESS, the HR platform used company-wide, and I put AI into daily use there: a resume search that ranks by meaning, an MCP server that gives AI agents real data to work with, and the web client for Neo, an HR assistant with live voice calls.
+- 💼 **Senior software engineer at TMC.** I build and own ESS, the HR platform used company-wide. I built its onboarding, resignation and HR letter modules, and Neo, our AI HR assistant, writes those letters from a chat.
 - 🔄 **From QuickBooks to Odoo.** I led TMC's move to Odoo ERP. The work won the TMC Excellence Award in 2026.
-- 📡 **Twinit.** IoT sensor data on TMC's digital-twin platform, from the APIs that take it in to dashboards that update in real time.
+- 📡 **Twinit.** Two web apps on the Twinit digital-twin platform, with live air-quality readings and heat maps.
 - 🤝 I review pull requests and mentor junior developers.
 
 ## Projects
